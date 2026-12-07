@@ -97,47 +97,19 @@
         height="1150"
         decoding="async"
       >
-      <div class="profile-content">
-        <header class="profile-header">
-          <h2 class="section-title" id="representative-title">代表</h2>
-          <p class="profile-name">コラーナ 理輝シング</p>
-          <p>
-            <span>1996年生まれ、横浜出身。</span>
-            <span>カーネギーメロン大学で計算機工学を専攻。</span>
-            <span>卒業後、株式会社ソニー・インタラクティブエンタテインメント（SIE）に入社。</span>
-            <span>PlayStation®5のローンチ開発に携わり、エンジニアリング組織戦略室を立ち上げる。</span>
-            <span>米国トップ大学の学生向けインターンシップ制度の創設や、TC39会合の日本誘致などを手がける。</span>
-            <span>学校法人サンモール・インターナショナルスクール評議員。</span>
-            <span>日英のバイリンガル。愛妻家。一児の父。</span>
-          </p>
-        </header>
-
-        <section class="career" aria-labelledby="career-title">
-          <h3 class="section-title" id="career-title">略歴</h3>
-          <ol class="career-list">
-            <li>
-              <time datetime="2015">2015</time>
-              <p>サンモール・インターナショナルスクール 卒業</p>
-            </li>
-            <li>
-              <time datetime="2019">2019</time>
-              <p>カーネギーメロン大学 卒業（計算機工学専攻）</p>
-            </li>
-            <li>
-              <time datetime="2019">2019</time>
-              <p>株式会社ソニー・インタラクティブエンタテインメント 入社</p>
-            </li>
-            <li>
-              <time datetime="2023">2023</time>
-              <p>学校法人サンモール・インターナショナルスクール 評議員就任</p>
-            </li>
-            <li>
-              <time datetime="2026">2026</time>
-              <p>Tonbo Technologies 立ち上げ</p>
-            </li>
-          </ol>
-        </section>
-      </div>
+      <header class="profile-header">
+        <h2 class="section-title" id="representative-title">代表</h2>
+        <p class="profile-name">コラーナ 理輝シング</p>
+        <p>
+          <span>1996年生まれ、横浜出身。</span>
+          <span>カーネギーメロン大学で計算機工学を専攻。</span>
+          <span>卒業後、株式会社ソニー・インタラクティブエンタテインメント（SIE）に入社。</span>
+          <span>PlayStation®5のローンチ開発に携わり、エンジニアリング組織戦略室を立ち上げる。</span>
+          <span>米国トップ大学の学生向けインターンシップ制度の創設や、TC39会合の日本誘致などを手がける。</span>
+          <span>学校法人サンモール・インターナショナルスクール評議員。</span>
+          <span>日英のバイリンガル。愛妻家。一児の父。</span>
+        </p>
+      </header>
     </section>
 
     <div class="info">
@@ -170,9 +142,9 @@
     </div>
   </main>
   <script>
-    // Paragraphs and the entire mobile career list share the same fit-to-one-line rule.
+    // Stack sentences only when each fits on one line.
     // Batch measurements so font, zoom, and width changes do not cause repeated reflows.
-    const layoutBlocks = [...document.querySelectorAll("[data-sentence-layout], .career-list")];
+    const layoutBlocks = [...document.querySelectorAll("[data-sentence-layout]")];
     const previousWidths = new WeakMap();
 
     function updateTextLayouts(blocks) {
@@ -180,10 +152,7 @@
 
       const layouts = blocks.map((block) => {
         const lineHeight = parseFloat(getComputedStyle(block).lineHeight);
-        const parts = block.matches(".career-list")
-          ? [...block.querySelectorAll("li > p")]
-          : [...block.children];
-        const hasWrappedPart = parts.some((part) => {
+        const hasWrappedPart = [...block.children].some((part) => {
           const range = document.createRange();
           range.selectNodeContents(part);
           return range.getBoundingClientRect().height > lineHeight + 1;

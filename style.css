@@ -22,14 +22,11 @@
 body,
 h1,
 h2,
-h3,
 p,
-ol,
 ul {
   margin: 0;
 }
 
-ol,
 ul {
   padding: 0;
   list-style: none;
@@ -60,23 +57,18 @@ a:focus-visible {
 /* Shared vertical stacks; rows and link lists keep their own layout rules. */
 .page,
 .intro,
-.profile-content,
 .profile-header,
-.career,
-.career-list,
 .product-list,
 .info {
   display: grid;
 }
 
 .intro,
-.profile-content,
 .info {
   gap: 2rem;
 }
 
 .profile-header,
-.career-list,
 .product-list {
   gap: 0.75rem;
 }
@@ -122,21 +114,6 @@ a:focus-visible {
   font-size: 1.5rem;
   font-weight: 500;
   line-height: 1.5;
-}
-
-.career {
-  gap: 1rem;
-}
-
-.career-list li {
-  display: grid;
-  grid-template-columns: 3rem minmax(0, 1fr);
-  gap: 1rem;
-}
-
-.career-list time {
-  font-family: "Helvetica Neue", Arial, sans-serif;
-  font-variant-numeric: tabular-nums;
 }
 
 .info-row {
@@ -188,20 +165,6 @@ a:focus-visible {
 
   .portrait {
     width: 15rem;
-  }
-
-  /* Stack all entries only when every description fits on one line.
-     Otherwise all entries flow inline, without a separate year column. */
-  .career-list li {
-    display: block;
-  }
-
-  .career-list p {
-    display: inline;
-  }
-
-  .career-list.stacked-sentences li > * {
-    display: block;
   }
 
   .info-row {
