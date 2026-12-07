@@ -1,0 +1,212 @@
+:root {
+  color-scheme: light;
+  --ink: #686868;
+  --link: #b34f46;
+  --label: #737373;
+  --border: #e9e9e9;
+  --sidebar-width: 16rem;
+  --column-gap: 4rem;
+  font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", Meiryo, sans-serif;
+  font-size: 100%;
+  font-weight: 400;
+  line-height: 1.75;
+  color: var(--ink);
+  background: #fff;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+h3,
+p,
+ol,
+ul {
+  margin: 0;
+}
+
+ol,
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+address {
+  font-style: normal;
+}
+
+a {
+  color: var(--link);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  overflow-wrap: anywhere;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 8px;
+}
+
+/* Shared vertical stacks; rows and link lists keep their own layout rules. */
+.page,
+.intro,
+.profile-content,
+.profile-header,
+.career,
+.career-list,
+.info {
+  display: grid;
+}
+
+.intro,
+.profile-content,
+.info {
+  gap: 2rem;
+}
+
+.profile-header,
+.career-list {
+  gap: 0.75rem;
+}
+
+.page {
+  gap: 4rem;
+  width: min(100% - 6rem, 72rem);
+  margin: 4rem auto;
+}
+
+.split-layout {
+  display: grid;
+  grid-template-columns: var(--sidebar-width) minmax(0, 1fr);
+  align-items: start;
+  gap: var(--column-gap);
+}
+
+[data-sentence-layout].stacked-sentences > span {
+  display: block;
+}
+
+.intro h1 {
+  line-height: 1;
+}
+
+.logo {
+  width: 22.5rem;
+}
+
+.portrait {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+.section-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--label);
+}
+
+.profile-name {
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.career {
+  gap: 1rem;
+}
+
+.career-list li {
+  display: grid;
+  grid-template-columns: 3rem minmax(0, 1fr);
+  gap: 1rem;
+}
+
+.career-list time {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+.info-row {
+  padding-top: 2rem;
+  border-top: 1px solid var(--border);
+}
+
+.info-row > .section-title {
+  text-align: right;
+}
+
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+@media (max-width: 800px) {
+  :root {
+    --sidebar-width: 14rem;
+    --column-gap: 2rem;
+  }
+
+  .page {
+    width: calc(100% - 4rem);
+    margin-top: 3.5rem;
+  }
+}
+
+@media (max-width: 620px) {
+  .page {
+    gap: 2.5rem;
+    width: calc(100% - 3rem);
+    margin: 2.5rem auto;
+  }
+
+  .logo {
+    width: 19rem;
+  }
+
+  .split-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  .profile {
+    gap: 2rem;
+  }
+
+  .portrait {
+    width: 15rem;
+  }
+
+  /* Stack all entries only when every description fits on one line.
+     Otherwise all entries flow inline, without a separate year column. */
+  .career-list li {
+    display: block;
+  }
+
+  .career-list p {
+    display: inline;
+  }
+
+  .career-list.stacked-sentences li > * {
+    display: block;
+  }
+
+  .info-row {
+    padding-top: 1.5rem;
+  }
+
+  .info-row > .section-title {
+    text-align: left;
+  }
+}

@@ -1,46 +1,205 @@
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <title>Tonbo Technologies</title>
-    <meta charset="utf-8">
-    <meta name="description" content="Homepage for Tonbo Technologies">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tonbo Technologies｜AIネイティブなウェブサービス開発</title>
+  <meta name="description" content="Tonbo Technologies（トンボテクノロジーズ）は、AIネイティブなウェブサービスの企画・開発・運営チームです。結婚・妊娠・出産・子育てなど、人生のかけがえのない瞬間をクリエイティビティとテクノロジーでより幸せに。">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://tonbotechnologies.co.jp/">
 
-    <style>
-      body {
-        margin: 0;
-        height: 100vh;
-        height: 100dvh;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: space-evenly;
-        background-color: #ffffff;
-        font-family: sans-serif;
-        font-size: 1.2rem;
-        letter-spacing: 0.1rem;
-        color: #686868;
-      }
+  <!-- Link previews use absolute URLs so crawlers can resolve every asset. -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="Tonbo Technologies">
+  <meta property="og:title" content="Tonbo Technologies｜AIネイティブなウェブサービス開発">
+  <meta property="og:description" content="人生のかけがえのない瞬間を、クリエイティビティとテクノロジーの力でより幸せに。AIネイティブなウェブサービスの企画・開発・運営チームです。">
+  <meta property="og:url" content="https://tonbotechnologies.co.jp/">
+  <meta property="og:image" content="https://tonbotechnologies.co.jp/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Tonbo Technologies（トンボテクノロジーズ）のロゴ">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@tonbo_tech">
+  <meta name="twitter:title" content="Tonbo Technologies｜AIネイティブなウェブサービス開発">
+  <meta name="twitter:description" content="人生のかけがえのない瞬間を、クリエイティビティとテクノロジーの力でより幸せに。">
+  <meta name="twitter:image" content="https://tonbotechnologies.co.jp/og-image.png">
+  <meta name="twitter:image:alt" content="Tonbo Technologies（トンボテクノロジーズ）のロゴ">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180">
+  <link rel="stylesheet" href="style.css">
 
-      img {
-        width: unset;
-        height: unset;
-        max-height: 80vh;
-        max-height: 80dvh;
-        max-width: 80vw;
-        max-width: 80dvw;
-      }
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://tonbotechnologies.co.jp/#organization",
+          "name": "Tonbo Technologies",
+          "alternateName": "トンボテクノロジーズ",
+          "url": "https://tonbotechnologies.co.jp/",
+          "logo": "https://tonbotechnologies.co.jp/favicon.svg",
+          "description": "AIネイティブなウェブサービスの企画・開発・運営チーム。",
+          "email": "contact@tonbotechnologies.co.jp",
+          "founder": {
+            "@type": "Person",
+            "name": "コラーナ 理輝シング",
+            "alternateName": "Riki Singh Khorana"
+          },
+          "sameAs": [
+            "https://linkedin.com/company/tonbotechnologies",
+            "https://github.com/tonbotechnologies",
+            "https://x.com/tonbo_tech"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://tonbotechnologies.co.jp/#website",
+          "url": "https://tonbotechnologies.co.jp/",
+          "name": "Tonbo Technologies",
+          "inLanguage": "ja",
+          "publisher": {
+            "@id": "https://tonbotechnologies.co.jp/#organization"
+          }
+        }
+      ]
+    }
+  </script>
+</head>
+<body>
+  <main class="page" id="main">
+    <header class="intro">
+      <h1>
+        <img class="logo" src="logo.svg" alt="Tonbo Technologies" width="1500" height="329">
+      </h1>
+      <p data-sentence-layout>
+        <span>Tonbo Technologies（トンボテクノロジーズ）は、AIネイティブなウェブサービス企画・開発・運営チームです。</span>
+        <span>結婚・妊娠・出産・子育てなど、人生のかけがえのない瞬間をクリエイティビティとテクノロジーの力でより幸せなものにすることをミッションとしています。</span>
+        <span>現在は、最初のプロダクトの開発を進めながら、年度内の法人化を目指して準備しています。</span>
+      </p>
+      <nav aria-label="Tonbo Technologiesの公式アカウント">
+        <ul class="social-links">
+          <li><a href="https://linkedin.com/company/tonbotechnologies">LinkedIn</a></li>
+          <li><a href="https://github.com/tonbotechnologies">GitHub</a></li>
+          <li><a href="https://x.com/tonbo_tech">X (Twitter)</a></li>
+        </ul>
+      </nav>
+    </header>
 
-    </style>
-  </head>
+    <section class="profile split-layout" aria-labelledby="representative-title">
+      <img
+        class="portrait"
+        src="profile.jpg"
+        alt="コラーナ 理輝シング"
+        width="920"
+        height="1150"
+        decoding="async"
+      >
+      <div class="profile-content">
+        <header class="profile-header">
+          <h2 class="section-title" id="representative-title">代表</h2>
+          <p class="profile-name">コラーナ 理輝シング</p>
+          <p>
+            <span>1996年生まれ、横浜出身。</span>
+            <span>カーネギーメロン大学で計算機工学を専攻。</span>
+            <span>卒業後、株式会社ソニー・インタラクティブエンタテインメント（SIE）に入社。</span>
+            <span>PlayStation®5のローンチ開発に携わり、エンジニアリング組織戦略室を立ち上げる。</span>
+            <span>米国トップ大学の学生向けインターンシップ制度の創設や、TC39会合の日本誘致などを手がける。</span>
+            <span>学校法人サンモール・インターナショナルスクール評議員。</span>
+            <span>日英のバイリンガル。愛妻家。一児の父。</span>
+          </p>
+        </header>
 
-  <body>
-    <header>Tonbo Technologies Inc.</header>
-    <main>
-      <img src="main-visual.svg" alt="Main Visual" width="2400" height="3800" fetchpriority="high">
-    </main>
-    <footer>Coming Soon.</footer>
-  </body>
+        <section class="career" aria-labelledby="career-title">
+          <h3 class="section-title" id="career-title">略歴</h3>
+          <ol class="career-list">
+            <li>
+              <time datetime="2015">2015</time>
+              <p>サンモール・インターナショナルスクール 卒業</p>
+            </li>
+            <li>
+              <time datetime="2019">2019</time>
+              <p>カーネギーメロン大学 卒業（計算機工学専攻）</p>
+            </li>
+            <li>
+              <time datetime="2019">2019</time>
+              <p>株式会社ソニー・インタラクティブエンタテインメント 入社</p>
+            </li>
+            <li>
+              <time datetime="2023">2023</time>
+              <p>学校法人サンモール・インターナショナルスクール 評議員就任</p>
+            </li>
+            <li>
+              <time datetime="2026">2026</time>
+              <p>Tonbo Technologies 立ち上げ</p>
+            </li>
+          </ol>
+        </section>
+      </div>
+    </section>
 
+    <div class="info">
+      <section class="info-row split-layout" aria-labelledby="team-title">
+        <h2 class="section-title" id="team-title">チーム</h2>
+        <p data-sentence-layout>
+          <span>日本にルーツを持つメンバーで構成される開発チームです。</span>
+          <span>米国のトップ大学での学びと実務経験を生かし、プロダクトの企画・開発に取り組んでいます。</span>
+        </p>
+      </section>
+
+      <section class="info-row split-layout" aria-labelledby="products-title">
+        <h2 class="section-title" id="products-title">プロダクト</h2>
+        <p><a href="https://piyostory.com/">ぴよストーリー</a></p>
+      </section>
+
+      <section class="info-row split-layout" aria-labelledby="contact-title">
+        <h2 class="section-title" id="contact-title">お問い合わせ</h2>
+        <address>
+          <a href="mailto:contact@tonbotechnologies.co.jp">contact@tonbotechnologies.co.jp</a>
+        </address>
+      </section>
+    </div>
+  </main>
+  <script>
+    // Paragraphs and the entire mobile career list share the same fit-to-one-line rule.
+    // Batch measurements so font, zoom, and width changes do not cause repeated reflows.
+    const layoutBlocks = [...document.querySelectorAll("[data-sentence-layout], .career-list")];
+    const previousWidths = new WeakMap();
+
+    function updateTextLayouts(blocks) {
+      blocks.forEach((block) => block.classList.add("stacked-sentences"));
+
+      const layouts = blocks.map((block) => {
+        const lineHeight = parseFloat(getComputedStyle(block).lineHeight);
+        const parts = block.matches(".career-list")
+          ? [...block.querySelectorAll("li > p")]
+          : [...block.children];
+        const hasWrappedPart = parts.some((part) => {
+          const range = document.createRange();
+          range.selectNodeContents(part);
+          return range.getBoundingClientRect().height > lineHeight + 1;
+        });
+        previousWidths.set(block, block.getBoundingClientRect().width);
+        return { block, stacked: !hasWrappedPart };
+      });
+
+      layouts.forEach(({ block, stacked }) => {
+        block.classList.toggle("stacked-sentences", stacked);
+      });
+    }
+
+    const sentenceObserver = new ResizeObserver((entries) => {
+      const resizedBlocks = entries
+        .filter(({ target, contentRect }) => contentRect.width !== previousWidths.get(target))
+        .map(({ target }) => target);
+      if (resizedBlocks.length) updateTextLayouts(resizedBlocks);
+    });
+
+    updateTextLayouts(layoutBlocks);
+    layoutBlocks.forEach((block) => sentenceObserver.observe(block));
+    document.fonts.addEventListener("loadingdone", () => updateTextLayouts(layoutBlocks));
+  </script>
+</body>
 </html>
